@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>サポート — ちょピタ（ExactRoll） | Wellsteria LLC</title>
+  <meta name="description" content="アプリ「ちょピタ（ExactRoll）」のサポートページ。お問い合わせ先とよくある質問。">
+  <link rel="alternate" hreflang="ja" href="https://wellsteria.com/exactroll/support/">
+  <link rel="alternate" hreflang="en" href="https://wellsteria.com/en/exactroll/support/">
+  <style>
+    :root {
+      --ink: #201a17;
+      --ink-soft: #5c534d;
+      --ink-faint: #8a8079;
+      --paper: #faf7f2;
+      --surface: #ffffff;
+      --line: #ece6dd;
+      --accent: #b4302b;
+      --accent-deep: #8f231f;
+      --wrap: 52rem;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      font-family: var(--font);
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.75;
+      font-size: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: var(--wrap);
+      margin-inline: auto;
+      padding-inline: clamp(1.25rem, 5vw, 2.5rem);
+    }
+
+    a { color: var(--accent-deep); }
+
+    .site-head {
+      border-bottom: 1px solid var(--line);
+      background: color-mix(in srgb, var(--paper) 88%, transparent);
+      position: sticky;
+      top: 0;
+      backdrop-filter: saturate(120%) blur(8px);
+      z-index: 10;
+    }
+    .site-head .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-block: 1.1rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 0.55rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .brand .mark {
+      width: 0.55rem;
+      height: 0.55rem;
+      border-radius: 50%;
+      background: var(--accent);
+      transform: translateY(-0.05rem);
+    }
+    .head-loc { color: var(--ink-faint); font-size: 0.9rem; }
+
+    main { padding-block: clamp(2.5rem, 2rem + 3vw, 4.5rem) clamp(3rem, 2.5rem + 3vw, 5rem); }
+
+    h1 {
+      font-size: clamp(1.9rem, 1.5rem + 1.8vw, 2.6rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin: 0 0 0.4rem;
+    }
+    .lede { color: var(--ink-soft); margin: 0 0 0.25rem; }
+    .updated { color: var(--ink-faint); font-size: 0.9rem; margin: 0 0 2.75rem; }
+
+    h2 {
+      font-size: 1.2rem;
+      letter-spacing: -0.01em;
+      margin: 2.75rem 0 0.75rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--line);
+    }
+    h3 { font-size: 1.02rem; margin: 1.75rem 0 0.5rem; }
+    p, li { color: var(--ink-soft); }
+    p { margin: 0 0 1rem; }
+    ul, ol { margin: 0 0 1rem; padding-left: 1.35rem; }
+    li { margin-bottom: 0.4rem; }
+    strong { color: var(--ink); font-weight: 700; }
+
+    .table-scroll { overflow-x: auto; margin: 0 0 1.25rem; }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      /* 幅を強制すると狭い画面で住所が切れて横スクロールになる。折り返させたほうが読める。
+         .table-scroll は将来列が増えたときの保険として残す。 */
+      min-width: 0;
+      font-size: 0.95rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.7rem 0.9rem;
+      border-bottom: 1px solid var(--line);
+      color: var(--ink-soft);
+      vertical-align: top;
+    }
+    th { color: var(--ink); font-weight: 700; white-space: nowrap; }
+    tr:last-child th, tr:last-child td { border-bottom: 0; }
+
+    .note {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 1rem 1.15rem;
+      margin: 0 0 1.25rem;
+    }
+    .note p:last-child { margin-bottom: 0; }
+
+    .en { margin-top: 3.5rem; }
+    .en p, .en li { font-size: 0.95rem; }
+
+    footer {
+      border-top: 1px solid var(--line);
+      color: var(--ink-faint);
+      font-size: 0.9rem;
+    }
+    footer .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-block: 1.6rem;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #f2ece4;
+        --ink-soft: #b7aea4;
+        --ink-faint: #857c72;
+        --paper: #16130f;
+        --surface: #1e1a15;
+        --line: #2c2620;
+        --accent: #e06a5a;
+        --accent-deep: #ef8577;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="/">
+        <span class="mark" aria-hidden="true"></span>
+        Wellsteria <span class="llc">LLC</span>
+      </a>
+      <a class="head-loc" href="/en/exactroll/support/" hreflang="en" lang="en">English</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h1>サポート</h1>
+      <p class="lede">アプリ「ちょピタ（ExactRoll）」についてのお問い合わせとよくある質問</p>
+      <p class="updated">最終更新日: 2026年11月29日</p>
+
+      <div class="note">
+        <p><strong>お問い合わせ:</strong> <a href="mailto:info@wellsteria.com">info@wellsteria.com</a><br>
+        日本語・英語で承ります。営業日（米国中部時間）に順次ご返信します。</p>
+      </div>
+
+      <h2>よくある質問</h2>
+
+      <h3>機種変更したい／iPhone と iPad で続きから遊びたい</h3>
+      <p>進行データ（クリアした面・点数・リプレイ）は、<strong>同じ Apple ID の iCloud</strong> で自動的に引き継がれます。
+      新しい端末で、同じ Apple ID にサインインし、iCloud が有効になっていれば、アプリを開くだけで続きから遊べます。
+      うまく引き継がれないときは、iCloud の設定と、通信状態を確かめて、アプリを起動し直してください。</p>
+
+      <h3>「近日公開」の面は、いつ遊べますか</h3>
+      <p>バージョン 1.0 では、100 面のうち 25 面が遊べます。残りの面は、今後のアップデートで遊べるようになります
+      （一覧では「近日公開」と表示されます）。購入や条件は要りません。</p>
+
+      <h3>最初からやり直したい</h3>
+      <p>設定画面の「進捗をリセット」を押してください。確認のあと、すべてのクリア記録が消えます（元に戻せません）。
+      iCloud の分も、同じように消えます。</p>
+
+      <h3>データを送信したくない</h3>
+      <p>設定画面の「利用データの送信」をオフにすると、利用状況とクラッシュの情報の送信を止められます。
+      詳しくは<a href="/exactroll/privacy/">プライバシーポリシー</a>をご覧ください。</p>
+
+      <h3>ヒントと振り直し</h3>
+      <p>どちらも、面ごとに 1 回ずつ使えます。ヒントは次の一手を、振り直しは、動けない出目のときにダイスを振り直せます。</p>
+
+      <h3>不具合を見つけた</h3>
+      <p>次の 3 点を添えてご連絡いただけると助かります。①お使いの端末と iOS のバージョン ②面の ID（画面左上に出ます）③どの画面で、何をしたときに起きたか。</p>
+
+      <h2>関連ページ</h2>
+      <ul>
+        <li><a href="/exactroll/privacy/">プライバシーポリシー</a></li>
+        <li><a href="/licenses/">ライセンス表記</a></li>
+      </ul>
+
+      <section class="en">
+        <h2>English</h2>
+        <p>Support in English is at <a href="/en/exactroll/support/" hreflang="en" lang="en">wellsteria.com/en/exactroll/support/</a>.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Wellsteria LLC</span>
+      <a href="/exactroll/privacy/">プライバシーポリシー</a>
+    </div>
+  </footer>
+</body>
+</html>

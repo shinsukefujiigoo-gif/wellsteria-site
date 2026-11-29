@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — ExactRoll (ちょピタ) | Wellsteria LLC</title>
+  <meta name="description" content="Privacy policy for the app ExactRoll (ちょピタ) by Wellsteria LLC.">
+  <link rel="alternate" hreflang="ja" href="https://wellsteria.com/exactroll/privacy/">
+  <link rel="alternate" hreflang="en" href="https://wellsteria.com/en/exactroll/privacy/">
+  <style>
+    :root {
+      --ink: #201a17;
+      --ink-soft: #5c534d;
+      --ink-faint: #8a8079;
+      --paper: #faf7f2;
+      --surface: #ffffff;
+      --line: #ece6dd;
+      --accent: #b4302b;
+      --accent-deep: #8f231f;
+      --wrap: 52rem;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      font-family: var(--font);
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.75;
+      font-size: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: var(--wrap);
+      margin-inline: auto;
+      padding-inline: clamp(1.25rem, 5vw, 2.5rem);
+    }
+
+    a { color: var(--accent-deep); }
+
+    .site-head {
+      border-bottom: 1px solid var(--line);
+      background: color-mix(in srgb, var(--paper) 88%, transparent);
+      position: sticky;
+      top: 0;
+      backdrop-filter: saturate(120%) blur(8px);
+      z-index: 10;
+    }
+    .site-head .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-block: 1.1rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 0.55rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .brand .mark {
+      width: 0.55rem;
+      height: 0.55rem;
+      border-radius: 50%;
+      background: var(--accent);
+      transform: translateY(-0.05rem);
+    }
+    .head-loc { color: var(--ink-faint); font-size: 0.9rem; }
+
+    main { padding-block: clamp(2.5rem, 2rem + 3vw, 4.5rem) clamp(3rem, 2.5rem + 3vw, 5rem); }
+
+    h1 {
+      font-size: clamp(1.9rem, 1.5rem + 1.8vw, 2.6rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin: 0 0 0.4rem;
+    }
+    .lede { color: var(--ink-soft); margin: 0 0 0.25rem; }
+    .updated { color: var(--ink-faint); font-size: 0.9rem; margin: 0 0 2.75rem; }
+
+    h2 {
+      font-size: 1.2rem;
+      letter-spacing: -0.01em;
+      margin: 2.75rem 0 0.75rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--line);
+    }
+    h3 { font-size: 1.02rem; margin: 1.75rem 0 0.5rem; }
+    p, li { color: var(--ink-soft); }
+    p { margin: 0 0 1rem; }
+    ul, ol { margin: 0 0 1rem; padding-left: 1.35rem; }
+    li { margin-bottom: 0.4rem; }
+    strong { color: var(--ink); font-weight: 700; }
+
+    .table-scroll { overflow-x: auto; margin: 0 0 1.25rem; }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      /* 幅を強制すると狭い画面で住所が切れて横スクロールになる。折り返させたほうが読める。
+         .table-scroll は将来列が増えたときの保険として残す。 */
+      min-width: 0;
+      font-size: 0.95rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.7rem 0.9rem;
+      border-bottom: 1px solid var(--line);
+      color: var(--ink-soft);
+      vertical-align: top;
+    }
+    th { color: var(--ink); font-weight: 700; white-space: nowrap; }
+    tr:last-child th, tr:last-child td { border-bottom: 0; }
+
+    .note {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 1rem 1.15rem;
+      margin: 0 0 1.25rem;
+    }
+    .note p:last-child { margin-bottom: 0; }
+
+    .en { margin-top: 3.5rem; }
+    .en p, .en li { font-size: 0.95rem; }
+
+    footer {
+      border-top: 1px solid var(--line);
+      color: var(--ink-faint);
+      font-size: 0.9rem;
+    }
+    footer .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-block: 1.6rem;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #f2ece4;
+        --ink-soft: #b7aea4;
+        --ink-faint: #857c72;
+        --paper: #16130f;
+        --surface: #1e1a15;
+        --line: #2c2620;
+        --accent: #e06a5a;
+        --accent-deep: #ef8577;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="/">
+        <span class="mark" aria-hidden="true"></span>
+        Wellsteria <span class="llc">LLC</span>
+      </a>
+      <a class="head-loc" href="/exactroll/privacy/" hreflang="ja" lang="ja">日本語</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h1>Privacy Policy</h1>
+      <p class="lede">How your information is handled in the app ExactRoll (ちょピタ)</p>
+      <p class="updated">Last updated: November 29, 2026</p>
+
+      <p>WELLSTERIA LLC ("we") sets out below how information is handled in the iOS app ExactRoll (ちょピタ) (the "App").</p>
+
+      <h2>1. Operator</h2>
+      <div class="table-scroll">
+        <table>
+          <tr><th>Operator</th><td>WELLSTERIA LLC</td></tr>
+          <tr><th>Address</th><td>2603 Kimbolton Dr, College Station, TX 77845-1233, U.S.A.</td></tr>
+          <tr><th>Contact</th><td><a href="mailto:info@wellsteria.com">info@wellsteria.com</a></td></tr>
+        </table>
+      </div>
+
+      <h2>2. Information we collect</h2>
+      <div class="note">
+        <p><strong>The App has no accounts. We do not collect your name, email address, postal address, phone number, location, or other information that directly identifies you.</strong>
+        We also <strong>do not track you for advertising</strong>: the App does not use the advertising identifier (IDFA) and does not track you across apps. Version 1.0 contains no ads.</p>
+      </div>
+
+      <h3>2.1 Game progress</h3>
+      <p>Cleared levels, scores, replays (records of your moves) and settings are stored on your device.
+      So that you can continue on a new device, or between your iPhone and iPad, your progress (cleared levels, scores and replays)
+      is also stored in <strong>Apple's iCloud (key-value storage)</strong>. iCloud is a service provided by Apple; the data is not sent to our servers and we cannot see it.
+      You can manage iCloud in your device settings (your Apple ID's iCloud).</p>
+
+      <h3>2.2 Usage and crash information (Firebase)</h3>
+      <p>To find problems and improve the App, we use Google's <strong>Firebase (Google Analytics and Crashlytics)</strong> to automatically collect the following:</p>
+      <ul>
+        <li>App launches, screens viewed, and "How to Play" pages viewed</li>
+        <li>Level starts and ends (level ID, result, number of moves, score) and use of hints and rerolls</li>
+        <li>An app installation identifier (issued by Firebase for each device)</li>
+        <li>Device model, OS version, language setting, and app version</li>
+        <li>Country or region estimated from your IP address (the App does not ask for location permission)</li>
+        <li>Records of crashes (crash logs and the state of the device at the time)</li>
+      </ul>
+      <p>This information is not collected together with your name or similar details.
+      <strong>You can stop the sending of usage and crash information by turning off "Share usage data" in the App's Settings.</strong></p>
+
+      <h2>3. How we use information</h2>
+      <ul>
+        <li>To save game progress and carry it over between devices (iCloud)</li>
+        <li>To find bugs and to improve level difficulty and usability</li>
+      </ul>
+
+      <h2>4. Sharing with third parties</h2>
+      <p>We <strong>do not sell</strong> the information we collect. We use the following services:</p>
+      <div class="table-scroll">
+        <table>
+          <tr><th>Provider</th><th>Purpose</th></tr>
+          <tr><td>Google LLC (Firebase / Google Analytics / Crashlytics)</td><td>Usage analytics and crash reporting</td></tr>
+          <tr><td>Apple Inc. (iCloud)</td><td>Storing game progress and carrying it over between devices</td></tr>
+        </table>
+      </div>
+      <p>We do not share information with anyone else except when required by law. If we add ads in the future, we will update this policy first and tell you.</p>
+
+      <h2>5. Where information is stored, and for how long</h2>
+      <ul>
+        <li>Game progress is stored on your device and in your own iCloud.</li>
+        <li>Usage and crash information is stored on Google's servers and is deleted automatically after a period set by Google Analytics' retention settings.</li>
+      </ul>
+
+      <h2>6. Your rights (access and deletion)</h2>
+      <p>If you delete the App from your device, the data on the device is removed. Progress stored in iCloud can be deleted in your device settings (managing your Apple ID's iCloud).
+      You can also erase your progress with "Reset Progress" in the App's Settings.</p>
+      <p>You can ask us to disclose, correct or delete the usage and crash information we hold. Please contact <a href="mailto:info@wellsteria.com">info@wellsteria.com</a>.</p>
+      <div class="note">
+        <p>The App is designed so that we cannot identify you. When you contact us, please tell us your device model and OS version.
+        Depending on the request, we may not be able to locate the information you mention.</p>
+      </div>
+
+      <h2>7. Children</h2>
+      <p>The App is not specially designed for children under 13. We do not collect personal information from children, and we show no ads and do no behavioral targeting.</p>
+
+      <h2>8. Governing law</h2>
+      <p>This policy is interpreted and applied in accordance with Japan's Act on the Protection of Personal Information and other applicable laws.</p>
+
+      <h2>9. Changes to this policy</h2>
+      <p>We may revise this policy when laws or our services change. For important changes, we will post a notice on this page or in the App.</p>
+
+      <section class="en">
+        <h2>日本語</h2>
+        <p>この方針の日本語版は <a href="/exactroll/privacy/" hreflang="ja" lang="ja">wellsteria.com/exactroll/privacy/</a> です。</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Wellsteria LLC</span>
+
+    </div>
+  </footer>
+</body>
+</html>
