@@ -1,0 +1,5 @@
+# GitHub Pages（Jekyll）の設定。点検の道具と作業用の文書をサイトとして公開しない。
+exclude:
+  - tools
+  - CLAUDE.md
+  - README.md

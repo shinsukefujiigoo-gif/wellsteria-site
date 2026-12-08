@@ -1,0 +1,10 @@
+#!/bin/sh
+# コミット前の点検（有効化: git config core.hooksPath .githooks）。
+# このリポは main に push した瞬間に GitHub Pages で公開されるので、公開前に止める。
+set -eu
+ROOT="$(git rev-parse --show-toplevel)"
+cd "$ROOT"
+python3 tools/check_site.py "$ROOT"
+if git diff --cached --name-only | grep -q '^tools/'; then
+  python3 -m unittest discover -q -s tools || { echo "NG: tools のテストが赤" >&2; exit 1; }
+fi

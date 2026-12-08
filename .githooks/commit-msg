@@ -1,0 +1,17 @@
+#!/bin/sh
+# コミットメッセージの1行目を <type>: <description> に揃える（CLAUDE.md「コミット」）。
+# 例外: Merge・Revert・fixup!/squash!
+set -eu
+subject="$(sed -n '/^[^#]/{p;q;}' "$1")"
+case "$subject" in
+  Merge\ *|Revert\ *|fixup!*|squash!*|amend!*) exit 0 ;;
+esac
+if printf '%s' "$subject" | grep -qE '^(feat|fix|refactor|docs|test|chore|perf|ci|style)(\([^)]+\))?: .+'; then
+  exit 0
+fi
+cat >&2 <<EOF
+NG: コミットの1行目が形式に合わない:
+    $subject
+形式: <type>: <description>   type = feat, fix, docs, style, refactor, test, chore, perf, ci
+EOF
+exit 1
