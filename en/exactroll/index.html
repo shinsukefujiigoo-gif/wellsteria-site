@@ -309,9 +309,16 @@
       }
       .fact { box-shadow: 0 1px 2px rgba(0,0,0,0.3), 0 22px 46px -28px rgba(0,0,0,0.7); }
     }
+    .faq { margin: 0; }
+    .faq dt { font-weight: 700; color: var(--ink); margin: 1.4rem 0 0.35rem; }
+    .faq dt:first-child { margin-top: 0; }
+    .faq dd { margin: 0; color: var(--ink-soft); }
   </style>
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ExactRoll", "alternateName": "ちょピタ", "description": "Read your dice rolls and land exactly on the goal. A solo dice puzzle of luck and planning. Out now on iPhone and iPad (the first 25 levels are free). A 5-level browser demo is also available.", "url": "https://wellsteria.com/en/exactroll/", "image": "https://wellsteria.com/exactroll/og.png", "applicationCategory": "GameApplication", "operatingSystem": "iOS, iPadOS", "installUrl": "https://apps.apple.com/us/app/id6836576689?pt=129168037&ct=site_exactroll_en&mt=8", "inLanguage": ["ja", "en"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Wellsteria LLC", "url": "https://wellsteria.com/"}}
+  {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ExactRoll", "alternateName": "ちょピタ", "description": "Read your dice rolls and land exactly on the goal. A solo dice puzzle of luck and planning. Out now on iPhone and iPad (the first 25 levels are free). A 5-level browser demo is also available.", "url": "https://wellsteria.com/en/exactroll/", "image": "https://wellsteria.com/exactroll/og.png", "applicationCategory": "GameApplication", "operatingSystem": "iOS, iPadOS", "installUrl": "https://apps.apple.com/us/app/id6836576689?pt=129168037&ct=site_exactroll_en&mt=8", "inLanguage": ["ja", "en"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Wellsteria LLC", "url": "https://wellsteria.com/"}, "genre": "Puzzle", "datePublished": "2026-12-05", "applicationSubCategory": "Dice puzzle", "author": {"@type": "Organization", "name": "Wellsteria LLC", "url": "https://wellsteria.com/"}, "sameAs": ["https://chopita.pages.dev/", "https://apps.apple.com/jp/app/id6836576689"]}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is ExactRoll?", "acceptedAnswer": {"@type": "Answer", "text": "A solo dice puzzle. You move across the board by the total of your dice rolls, stop on every checkpoint, then land exactly on the goal to clear the level. It can't be solved by luck alone or by thinking alone. The board and characters are all hand-drawn illustrations. In Japan the game is called ちょピタ (Chopita)."}}, {"@type": "Question", "name": "Is ExactRoll free?", "acceptedAnswer": {"@type": "Answer", "text": "The first 25 levels are free. The other 75 levels come with the Full 100-Level Pack, a one-time purchase."}}, {"@type": "Question", "name": "Can I play it in a browser?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A free 5-level browser demo needs no sign-up. Play it at chopita.pages.dev."}}, {"@type": "Question", "name": "How many levels are there?", "acceptedAnswer": {"@type": "Answer", "text": "100 levels in total. Ice and volcanoes, wormholes and standing stones, and the mystery circle appear as you go."}}, {"@type": "Question", "name": "Which devices can I play it on?", "acceptedAnswer": {"@type": "Answer", "text": "iPhone and iPad (iOS / iPadOS), from the App Store. The browser demo plays on desktop and mobile browsers."}}, {"@type": "Question", "name": "Who makes ExactRoll?", "acceptedAnswer": {"@type": "Answer", "text": "Wellsteria LLC, an independent game studio. Our other game is Santa WANTED."}}]}
   </script>
 </head>
 <body>
@@ -356,6 +363,9 @@
         <p class="kicker">About</p>
         <h2 id="about-heading">Read the dice. Stop exactly.</h2>
         <div class="prose">
+          <p><strong>ExactRoll (ちょピタ in Japan) is a solo dice puzzle: read your dice rolls and land exactly on the goal. Out now on iPhone and iPad with 100 levels, the first 25 free. A 5-level browser demo is also playable. Made by Wellsteria LLC.</strong></p>
+        </div>
+        <div class="prose">
           <p>Each turn the dice roll themselves, and you walk the board one tile at a time for the total. Stop on every checkpoint, then land exactly on the goal to clear the level. Passing over it doesn&rsquo;t count.</p>
           <p>A bad roll can still be rescued by a good route, and a good roll can still miss if you read it wrong. It is a solo puzzle you can&rsquo;t solve by luck alone or by thinking alone.</p>
           <p>Some levels let you split the dice up. The board and the characters are all hand-drawn illustrations.</p>
@@ -395,6 +405,27 @@
             <span class="state">Download &rarr;</span>
           </a>
         </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="faq-heading">
+      <div class="wrap">
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <dl class="faq prose" id="faq">
+          <dt>What is ExactRoll?</dt>
+          <dd>A solo dice puzzle. You move across the board by the total of your dice rolls, stop on every checkpoint, then land exactly on the goal to clear the level. It can't be solved by luck alone or by thinking alone. The board and characters are all hand-drawn illustrations. In Japan the game is called ちょピタ (Chopita).</dd>
+          <dt>Is ExactRoll free?</dt>
+          <dd>The first 25 levels are free. The other 75 levels come with the Full 100-Level Pack, a one-time purchase.</dd>
+          <dt>Can I play it in a browser?</dt>
+          <dd>Yes. A free 5-level browser demo needs no sign-up. Play it at <a href="https://chopita.pages.dev/">chopita.pages.dev</a>.</dd>
+          <dt>How many levels are there?</dt>
+          <dd>100 levels in total. Ice and volcanoes, wormholes and standing stones, and the mystery circle appear as you go.</dd>
+          <dt>Which devices can I play it on?</dt>
+          <dd>iPhone and iPad (iOS / iPadOS), from the App Store. The browser demo plays on desktop and mobile browsers.</dd>
+          <dt>Who makes ExactRoll?</dt>
+          <dd>Wellsteria LLC, an independent game studio. Our other game is Santa WANTED.</dd>
+        </dl>
       </div>
     </section>
 

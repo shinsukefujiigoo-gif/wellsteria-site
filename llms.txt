@@ -1,0 +1,15 @@
+# Wellsteria LLC
+
+> Wellsteria LLC is an independent game studio. We make hand-drawn mobile games for iOS and Android. 独立系ゲームスタジオ Wellsteria LLC の公式サイトです。
+
+## Games / ゲーム
+
+- [ExactRoll / ちょピタ](https://wellsteria.com/en/exactroll/): A solo dice puzzle. Read your dice rolls and land exactly on the goal. 100 levels (first 25 free), out on iPhone and iPad since 2026-12-05. A free 5-level browser demo is at https://chopita.pages.dev/ . 日本語: https://wellsteria.com/exactroll/
+- [Santa WANTED / サンタ募集中](https://wellsteria.com/en/santa/): A relaxed management sim. Raise elves and reindeer and deliver presents around the world over one in-game year. iOS and Android. 日本語: https://wellsteria.com/santa/
+
+## Support / サポート
+
+- [ExactRoll support](https://wellsteria.com/en/exactroll/support/)
+- [Santa WANTED support](https://wellsteria.com/en/support/)
+- [Privacy policy](https://wellsteria.com/en/privacy/)
+- Contact: info@wellsteria.com
