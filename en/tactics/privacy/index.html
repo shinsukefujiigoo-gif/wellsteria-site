@@ -206,12 +206,13 @@
       <h3>2.2 Usage and crash information (Firebase)</h3>
       <p>To find problems and improve the App, we use Google's <strong>Firebase (Google Analytics and Crashlytics)</strong> to automatically collect the following:</p>
       <ul>
-        <li>App launches, screens viewed, and "How to Play" pages viewed</li>
-        <li>Level starts and ends (level ID, result, number of moves, score) and use of hints</li>
+        <li>App launches (recorded automatically by Firebase)</li>
+        <li>Level starts and ends (level ID, whether you cleared or failed, moves used and the move limit, and which attempt it was in this session)</li>
+        <li>That you opened the purchase screen (where from, and how many levels are still locked) and the result of purchase actions (purchased, deferred, failed, restored, and so on; for a failure, the kind of store error)</li>
         <li>An app installation identifier (issued by Firebase for each device)</li>
         <li>Device model, OS version, language setting, and app version</li>
         <li>Country or region estimated from your IP address (the App does not ask for location permission)</li>
-        <li>Records of crashes (crash logs and the state of the device at the time)</li>
+        <li>Records of crashes (crash logs, the state of the device at the time, and the ID of the level being played)</li>
       </ul>
       <p>This information is not collected together with your name or similar details.
       <strong>You can stop the sending of usage and crash information by turning off "Share usage data" in the App's Settings.</strong></p>
