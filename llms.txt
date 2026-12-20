@@ -5,6 +5,7 @@
 ## Games / ゲーム
 
 - [ExactRoll / ちょピタ](https://wellsteria.com/en/exactroll/): A solo dice puzzle. Read your dice rolls and land exactly on the goal. 100 levels (25 free), in English, Japanese and Traditional Chinese, out on iPhone and iPad since 2026-12-05. A free 5-level browser demo is at https://chopita.pages.dev/ . 日本語: https://wellsteria.com/exactroll/
+- [ExactRoll Tactics / タクティクスちょピタ](https://wellsteria.com/en/tactics/): In development. A luck-free dice puzzle for iPhone and iPad: every roll is shown from the start and each level has exactly one solution. Release date and price not yet announced. 日本語: https://wellsteria.com/tactics/
 - [Santa WANTED / サンタ募集中](https://wellsteria.com/en/santa/): A relaxed management sim. Raise elves and reindeer and deliver presents around the world over one in-game year. iOS and Android. 日本語: https://wellsteria.com/santa/
 
 ## Support / サポート

@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>タクティクスちょピタ（ExactRoll Tactics）— 運の要素がない、固定出目のパズルゲーム | Wellsteria LLC</title>
+  <meta name="description" content="「タクティクスちょピタ」は、サイコロの出目が最初から全部見えていて、運の要素がない iPhone・iPad 向けのパズルゲーム。各面の正解はちょうど1通り。開発中です。">
+  <link rel="alternate" hreflang="ja" href="https://wellsteria.com/tactics/">
+  <link rel="alternate" hreflang="en" href="https://wellsteria.com/en/tactics/">
+  <style>
+    :root {
+      --ink: #201a17;
+      --ink-soft: #5c534d;
+      --ink-faint: #8a8079;
+      --paper: #faf7f2;
+      --surface: #ffffff;
+      --line: #ece6dd;
+      --accent: #b4302b;
+      --accent-deep: #8f231f;
+      --wrap: 52rem;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      font-family: var(--font);
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.75;
+      font-size: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: var(--wrap);
+      margin-inline: auto;
+      padding-inline: clamp(1.25rem, 5vw, 2.5rem);
+    }
+
+    a { color: var(--accent-deep); }
+
+    .site-head {
+      border-bottom: 1px solid var(--line);
+      background: color-mix(in srgb, var(--paper) 88%, transparent);
+      position: sticky;
+      top: 0;
+      backdrop-filter: saturate(120%) blur(8px);
+      z-index: 10;
+    }
+    .site-head .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-block: 1.1rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 0.55rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .brand .mark {
+      width: 0.55rem;
+      height: 0.55rem;
+      border-radius: 50%;
+      background: var(--accent);
+      transform: translateY(-0.05rem);
+    }
+    .head-loc { color: var(--ink-faint); font-size: 0.9rem; }
+
+    main { padding-block: clamp(2.5rem, 2rem + 3vw, 4.5rem) clamp(3rem, 2.5rem + 3vw, 5rem); }
+
+    h1 {
+      font-size: clamp(1.9rem, 1.5rem + 1.8vw, 2.6rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin: 0 0 0.4rem;
+    }
+    .lede { color: var(--ink-soft); margin: 0 0 0.25rem; }
+    .updated { color: var(--ink-faint); font-size: 0.9rem; margin: 0 0 2.75rem; }
+
+    h2 {
+      font-size: 1.2rem;
+      letter-spacing: -0.01em;
+      margin: 2.75rem 0 0.75rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--line);
+    }
+    h3 { font-size: 1.02rem; margin: 1.75rem 0 0.5rem; }
+    p, li { color: var(--ink-soft); }
+    p { margin: 0 0 1rem; }
+    ul, ol { margin: 0 0 1rem; padding-left: 1.35rem; }
+    li { margin-bottom: 0.4rem; }
+    strong { color: var(--ink); font-weight: 700; }
+
+    .table-scroll { overflow-x: auto; margin: 0 0 1.25rem; }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      /* 幅を強制すると狭い画面で住所が切れて横スクロールになる。折り返させたほうが読める。
+         .table-scroll は将来列が増えたときの保険として残す。 */
+      min-width: 0;
+      font-size: 0.95rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.7rem 0.9rem;
+      border-bottom: 1px solid var(--line);
+      color: var(--ink-soft);
+      vertical-align: top;
+    }
+    th { color: var(--ink); font-weight: 700; white-space: nowrap; }
+    tr:last-child th, tr:last-child td { border-bottom: 0; }
+
+    .note {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 1rem 1.15rem;
+      margin: 0 0 1.25rem;
+    }
+    .note p:last-child { margin-bottom: 0; }
+
+    .en { margin-top: 3.5rem; }
+    .en p, .en li { font-size: 0.95rem; }
+
+    footer {
+      border-top: 1px solid var(--line);
+      color: var(--ink-faint);
+      font-size: 0.9rem;
+    }
+    footer .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-block: 1.6rem;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #f2ece4;
+        --ink-soft: #b7aea4;
+        --ink-faint: #857c72;
+        --paper: #16130f;
+        --surface: #1e1a15;
+        --line: #2c2620;
+        --accent: #e06a5a;
+        --accent-deep: #ef8577;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="/">
+        <span class="mark" aria-hidden="true"></span>
+        Wellsteria <span class="llc">LLC</span>
+      </a>
+      <a class="head-loc" href="/en/tactics/" hreflang="en" lang="en">English</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h1>タクティクスちょピタ</h1>
+      <p class="lede">ExactRoll Tactics — 運の要素がない、固定出目のパズルゲーム（iPhone・iPad・開発中）</p>
+      <p class="updated">最終更新日: 2026年12月19日</p>
+
+      <div class="note">
+        <p><strong>開発中です。</strong>配信日・価格は決まり次第お知らせします。</p>
+      </div>
+
+      <h2>どんなゲーム？</h2>
+      <p>サイコロの出目が、最初から<strong>全部見えている</strong>ひとり用のパズルです。運で結果が変わることはありません。
+      出目をどう使えば、ぴったりゴールに止まれるか。先を読んで、一手ずつ進みます。</p>
+      <p>どの面も、クリアできる手順は<strong>ちょうど1通り</strong>。当てずっぽうでは解けず、考えた分だけ手応えがあります。</p>
+      <p>『ちょピタ』（サイコロの出目は乱数）の姉妹作です。『ちょピタ』は運と読みを楽しむゲーム、こちらは読みだけで解くゲームです。</p>
+
+      <h2>特長</h2>
+      <ul>
+        <li>全100面の本編と、本編とは別の無料のお試し面</li>
+        <li>ルールは3種類: 合計で1手／自由に分ける／決まった手数に割る</li>
+        <li>氷・火山・チェックポイント・ワームホール・ストーンヘンジ・UFO など、仕掛けのあるマス</li>
+        <li>日本語・英語・繁体字に対応（端末の言語に従います）</li>
+        <li>iPhone・iPad 向け</li>
+      </ul>
+
+      <h2>関連ページ</h2>
+      <ul>
+        <li><a href="/tactics/support/">サポート</a></li>
+        <li><a href="/tactics/privacy/">プライバシーポリシー</a></li>
+        <li><a href="/exactroll/">ちょピタ（姉妹作・配信中）</a></li>
+      </ul>
+
+      <section class="en">
+        <h2>English</h2>
+        <p>ExactRoll Tactics, in English: <a href="/en/tactics/" hreflang="en" lang="en">wellsteria.com/en/tactics/</a>.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Wellsteria LLC</span>
+      <a href="/tactics/privacy/">プライバシーポリシー</a>
+    </div>
+  </footer>
+</body>
+</html>
