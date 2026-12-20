@@ -313,6 +313,9 @@
     .faq dt { font-weight: 700; color: var(--ink); margin: 1.4rem 0 0.35rem; }
     .faq dt:first-child { margin-top: 0; }
     .faq dd { margin: 0; color: var(--ink-soft); }
+    .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+    .shots img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); }
+    @media (max-width: 640px) { .shots { grid-template-columns: repeat(2, 1fr); } }
   </style>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Santa WANTED", "alternateName": "サンタ募集中", "description": "Santa candidates wanted. Raise elves and reindeer, and spend a whole year delivering presents to children around the world in this relaxed management sim.", "url": "https://wellsteria.com/en/santa/", "image": "https://wellsteria.com/santa/og.png", "applicationCategory": "GameApplication", "operatingSystem": "iOS, iPadOS, Android", "installUrl": ["https://apps.apple.com/app/id6790641606", "https://play.google.com/store/apps/details?id=com.wellsteria.allyearsanta"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Wellsteria LLC", "url": "https://wellsteria.com/"}, "genre": "Simulation", "applicationSubCategory": "Management simulation", "author": {"@type": "Organization", "name": "Wellsteria LLC", "url": "https://wellsteria.com/"}, "sameAs": ["https://x.com/santa_boshu", "https://apps.apple.com/app/id6790641606", "https://play.google.com/store/apps/details?id=com.wellsteria.allyearsanta"]}
@@ -387,6 +390,19 @@
             <p>Every delivery adds an ornament. A year&rsquo;s worth of work becomes one tree.</p>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="shots-heading">
+      <div class="wrap">
+        <p class="kicker">Screenshots</p>
+        <h2 id="shots-heading">Screenshots</h2>
+        <ul class="shots">
+          <li><img src="/santa/img/en_01_tree.webp" width="440" height="952" alt="Decorating the Christmas tree" loading="lazy" decoding="async"></li>
+          <li><img src="/santa/img/en_02_workshop.webp" width="440" height="952" alt="The workshop where presents are made" loading="lazy" decoding="async"></li>
+          <li><img src="/santa/img/en_03_ranch.webp" width="440" height="952" alt="The ranch where reindeer are raised" loading="lazy" decoding="async"></li>
+          <li><img src="/santa/img/en_08_map.webp" width="440" height="952" alt="The world map of delivery cities" loading="lazy" decoding="async"></li>
+        </ul>
       </div>
     </section>
 

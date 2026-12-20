@@ -313,6 +313,9 @@
     .faq dt { font-weight: 700; color: var(--ink); margin: 1.4rem 0 0.35rem; }
     .faq dt:first-child { margin-top: 0; }
     .faq dd { margin: 0; color: var(--ink-soft); }
+    .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+    .shots img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); }
+    @media (max-width: 640px) { .shots { grid-template-columns: repeat(2, 1fr); } }
   </style>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ちょピタ", "alternateName": "ExactRoll", "description": "サイコロの出目を読んで、ぴったりゴールに止まる。運と知力で解く、ひとり用のダイスパズル。iPhone・iPad で配信中（100面のうち25面は無料）。ブラウザの体験版（5面）も遊べます。", "url": "https://wellsteria.com/exactroll/", "image": "https://wellsteria.com/exactroll/og.png", "applicationCategory": "GameApplication", "operatingSystem": "iOS, iPadOS", "installUrl": "https://apps.apple.com/jp/app/id6836576689?pt=129168037&ct=site_exactroll&mt=8", "inLanguage": ["ja", "en", "zh-Hant"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "publisher": {"@type": "Organization", "name": "Wellsteria LLC", "url": "https://wellsteria.com/"}, "genre": "Puzzle", "datePublished": "2026-12-05", "applicationSubCategory": "Dice puzzle", "author": {"@type": "Organization", "name": "Wellsteria LLC", "url": "https://wellsteria.com/"}, "sameAs": ["https://chopita.pages.dev/", "https://apps.apple.com/jp/app/id6836576689"]}
@@ -383,6 +386,19 @@
             <p>UFOにキャラがさらわれて、宇宙人になって遠くのマスに降ります。</p>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="shots-heading">
+      <div class="wrap">
+        <p class="kicker">Screenshots</p>
+        <h2 id="shots-heading">スクリーンショット</h2>
+        <ul class="shots">
+          <li><img src="/exactroll/img/ja_1.webp" width="440" height="957" alt="盤面の例 1（出目を読んでゴールを目指す）" loading="lazy" decoding="async"></li>
+          <li><img src="/exactroll/img/ja_2.webp" width="440" height="957" alt="盤面の例 2（出目を読んでゴールを目指す）" loading="lazy" decoding="async"></li>
+          <li><img src="/exactroll/img/ja_3.webp" width="440" height="957" alt="盤面の例 3（出目を読んでゴールを目指す）" loading="lazy" decoding="async"></li>
+          <li><img src="/exactroll/img/ja_4.webp" width="440" height="957" alt="盤面の例 4（出目を読んでゴールを目指す）" loading="lazy" decoding="async"></li>
+        </ul>
       </div>
     </section>
 
