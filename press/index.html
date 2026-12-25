@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>プレス素材 / Press kit | Wellsteria LLC</title>
+  <meta name="description" content="Wellsteria LLC のゲームを紹介する記事や動画のための画像とアイコン。Images and icons for articles and videos about our games.">
+  <link rel="canonical" href="https://wellsteria.com/press/">
+  <style>
+    :root {
+      --ink: #201a17;
+      --ink-soft: #5c534d;
+      --ink-faint: #8a8079;
+      --paper: #faf7f2;
+      --surface: #ffffff;
+      --line: #ece6dd;
+      --accent: #b4302b;
+      --accent-deep: #8f231f;
+      --wrap: 52rem;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      font-family: var(--font);
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.75;
+      font-size: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: var(--wrap);
+      margin-inline: auto;
+      padding-inline: clamp(1.25rem, 5vw, 2.5rem);
+    }
+
+    a { color: var(--accent-deep); }
+
+    .site-head {
+      border-bottom: 1px solid var(--line);
+      background: color-mix(in srgb, var(--paper) 88%, transparent);
+      position: sticky;
+      top: 0;
+      backdrop-filter: saturate(120%) blur(8px);
+      z-index: 10;
+    }
+    .site-head .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-block: 1.1rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 0.55rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .brand .mark {
+      width: 0.55rem;
+      height: 0.55rem;
+      border-radius: 50%;
+      background: var(--accent);
+      transform: translateY(-0.05rem);
+    }
+    .head-loc { color: var(--ink-faint); font-size: 0.9rem; }
+
+    main { padding-block: clamp(2.5rem, 2rem + 3vw, 4.5rem) clamp(3rem, 2.5rem + 3vw, 5rem); }
+
+    h1 {
+      font-size: clamp(1.9rem, 1.5rem + 1.8vw, 2.6rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin: 0 0 0.4rem;
+    }
+    .lede { color: var(--ink-soft); margin: 0 0 0.25rem; }
+    .updated { color: var(--ink-faint); font-size: 0.9rem; margin: 0 0 2.75rem; }
+
+    h2 {
+      font-size: 1.2rem;
+      letter-spacing: -0.01em;
+      margin: 2.75rem 0 0.75rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--line);
+    }
+    h3 { font-size: 1.02rem; margin: 1.75rem 0 0.5rem; }
+    p, li { color: var(--ink-soft); }
+    p { margin: 0 0 1rem; }
+    ul, ol { margin: 0 0 1rem; padding-left: 1.35rem; }
+    li { margin-bottom: 0.4rem; }
+    strong { color: var(--ink); font-weight: 700; }
+
+    .table-scroll { overflow-x: auto; margin: 0 0 1.25rem; }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      /* 幅を強制すると狭い画面で住所が切れて横スクロールになる。折り返させたほうが読める。
+         .table-scroll は将来列が増えたときの保険として残す。 */
+      min-width: 0;
+      font-size: 0.95rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.7rem 0.9rem;
+      border-bottom: 1px solid var(--line);
+      color: var(--ink-soft);
+      vertical-align: top;
+    }
+    th { color: var(--ink); font-weight: 700; white-space: nowrap; }
+    tr:last-child th, tr:last-child td { border-bottom: 0; }
+
+    .note {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 1rem 1.15rem;
+      margin: 0 0 1.25rem;
+    }
+    .note p:last-child { margin-bottom: 0; }
+
+    .en { margin-top: 3.5rem; }
+    .en p, .en li { font-size: 0.95rem; }
+
+    footer {
+      border-top: 1px solid var(--line);
+      color: var(--ink-faint);
+      font-size: 0.9rem;
+    }
+    footer .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-block: 1.6rem;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #f2ece4;
+        --ink-soft: #b7aea4;
+        --ink-faint: #857c72;
+        --paper: #16130f;
+        --surface: #1e1a15;
+        --line: #2c2620;
+        --accent: #e06a5a;
+        --accent-deep: #ef8577;
+      }
+    }
+  
+    .kit-head { display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem; }
+    .kit-head img { width: 5rem; height: 5rem; border-radius: 22%; flex: none; }
+    .kit-head p { margin: 0; }
+    .shots { display: flex; gap: 0.6rem; overflow-x: auto; padding-bottom: 0.6rem; margin: 0 0 1rem; }
+    .shots img { width: 8.5rem; height: auto; flex: none; border-radius: 8px; border: 1px solid var(--line); }
+  </style>
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="/">
+        <span class="mark" aria-hidden="true"></span>
+        Wellsteria <span class="llc">LLC</span>
+      </a>
+      <span class="head-loc"><a href="#santa-ja" lang="ja">日本語</a> · <a href="#santa-en" lang="en">English</a> · <a href="#santa-zh-Hant" lang="zh-Hant">繁體中文</a></span>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h1>プレス素材 / Press kit</h1>
+      <p class="lede">ゲームを紹介する記事、レビュー、動画に、このページの画像をお使いいただけます。</p>
+      <p class="lede" lang="en">You can use the images on this page in articles, reviews and videos about our games.</p>
+      <p class="lede" lang="zh-Hant">介紹本遊戲的報導、評測與影片，皆可使用本頁的圖片。</p>
+      <p><a href="mailto:info@wellsteria.com">info@wellsteria.com</a></p>
+
+      <section lang="ja" id="santa-ja">
+        <h2>サンタ募集中</h2>
+        <div class="kit-head">
+          <img src="/press/santa/img/icon.webp" width="256" height="256" alt="">
+          <p>サンタクロース候補になって、1月から12月までの1年をかけてエルフとトナカイを育て、世界の子どもたちへプレゼントを届ける手描きの育成シミュレーションです。</p>
+        </div>
+        <div class="table-scroll"><table>
+          <tr><th scope="row">機種</th><td>iOS・Android</td></tr>
+          <tr><th scope="row">価格</th><td>基本無料（アプリ内課金・任意で見る動画広告あり）</td></tr>
+          <tr><th scope="row">言語</th><td>日本語、英語、繁体字中国語、簡体字中国語、韓国語、スペイン語</td></tr>
+          <tr><th scope="row">開発・販売</th><td>Wellsteria LLC</td></tr>
+          <tr><th scope="row">リンク</th><td><a href="https://apps.apple.com/app/id6790641606">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.wellsteria.allyearsanta">Google Play</a> · <a href="/santa/">作品ページ</a></td></tr>
+        </table></div>
+        <div class="shots" tabindex="0" role="group" aria-label="スクリーンショット">
+          <img src="/press/santa/img/ja_01_minigame.webp" width="320" height="693" loading="lazy" alt="毎月ちがうミニゲーム">
+          <img src="/press/santa/img/ja_02_workshop.webp" width="320" height="693" loading="lazy" alt="プレゼントをつくる工房">
+          <img src="/press/santa/img/ja_03_ranch.webp" width="320" height="693" loading="lazy" alt="トナカイの牧場">
+          <img src="/press/santa/img/ja_04_farm.webp" width="320" height="693" loading="lazy" alt="エルフと素材の畑">
+          <img src="/press/santa/img/ja_05_dwarf.webp" width="320" height="693" loading="lazy" alt="ソリの整備">
+          <img src="/press/santa/img/ja_06_tree.webp" width="320" height="693" loading="lazy" alt="クリスマスツリー">
+          <img src="/press/santa/img/ja_07_letters.webp" width="320" height="693" loading="lazy" alt="世界から届く手紙">
+          <img src="/press/santa/img/ja_08_map.webp" width="320" height="693" loading="lazy" alt="世界配達マップ">
+        </div>
+        <p><a href="/press/santa/santa_press_ja.zip" download><strong>画像8枚とアイコンをダウンロード</strong></a>（ZIP, 6 MB）</p>
+      </section>
+
+      <section lang="en" id="santa-en">
+        <h2>Santa WANTED</h2>
+        <div class="kit-head">
+          <img src="/press/santa/img/icon.webp" width="256" height="256" alt="">
+          <p>A hand-drawn raising sim. You are a Santa candidate who spends an in-game year, January to December, raising elves and reindeer and delivering presents to children around the world.</p>
+        </div>
+        <div class="table-scroll"><table>
+          <tr><th scope="row">Platforms</th><td>iOS, Android</td></tr>
+          <tr><th scope="row">Price</th><td>Free, with in-app purchases and optional video ads</td></tr>
+          <tr><th scope="row">Languages</th><td>English, Japanese, Traditional Chinese, Simplified Chinese, Korean, Spanish</td></tr>
+          <tr><th scope="row">Developer</th><td>Wellsteria LLC</td></tr>
+          <tr><th scope="row">Links</th><td><a href="https://apps.apple.com/app/id6790641606">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.wellsteria.allyearsanta">Google Play</a> · <a href="/en/santa/">Game page</a></td></tr>
+        </table></div>
+        <div class="shots" tabindex="0" role="group" aria-label="Screenshots">
+          <img src="/press/santa/img/en_01_minigame.webp" width="320" height="693" loading="lazy" alt="A new minigame every month">
+          <img src="/press/santa/img/en_02_workshop.webp" width="320" height="693" loading="lazy" alt="The present workshop">
+          <img src="/press/santa/img/en_03_ranch.webp" width="320" height="693" loading="lazy" alt="The reindeer ranch">
+          <img src="/press/santa/img/en_04_farm.webp" width="320" height="693" loading="lazy" alt="Elves and material fields">
+          <img src="/press/santa/img/en_05_dwarf.webp" width="320" height="693" loading="lazy" alt="Tuning up the sleigh">
+          <img src="/press/santa/img/en_06_tree.webp" width="320" height="693" loading="lazy" alt="The Christmas tree">
+          <img src="/press/santa/img/en_07_letters.webp" width="320" height="693" loading="lazy" alt="Letters from around the world">
+          <img src="/press/santa/img/en_08_map.webp" width="320" height="693" loading="lazy" alt="World delivery map">
+        </div>
+        <p><a href="/press/santa/santa_press_en.zip" download><strong>Download 8 images and the icon</strong></a> (ZIP, 6 MB)</p>
+      </section>
+
+      <section lang="zh-Hant" id="santa-zh-Hant">
+        <h2>聖誕老人募集中</h2>
+        <div class="kit-head">
+          <img src="/press/santa/img/icon.webp" width="256" height="256" alt="">
+          <p>手繪風格的養成模擬遊戲。玩家是聖誕老人候選人，從 1 月到 12 月，用遊戲裡的一年培育精靈與馴鹿，把禮物送給世界各地的孩子。</p>
+        </div>
+        <div class="table-scroll"><table>
+          <tr><th scope="row">平台</th><td>iOS、Android</td></tr>
+          <tr><th scope="row">價格</th><td>免費（含 App 內購買、可自行選擇觀看的影片廣告）</td></tr>
+          <tr><th scope="row">語言</th><td>繁體中文、簡體中文、英文、日文、韓文、西班牙文</td></tr>
+          <tr><th scope="row">開發發行</th><td>Wellsteria LLC</td></tr>
+          <tr><th scope="row">連結</th><td><a href="https://apps.apple.com/app/id6790641606">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.wellsteria.allyearsanta">Google Play</a></td></tr>
+        </table></div>
+        <div class="shots" tabindex="0" role="group" aria-label="遊戲截圖">
+          <img src="/press/santa/img/zh-Hant_01_minigame.webp" width="320" height="693" loading="lazy" alt="每個月都有不同的小遊戲">
+          <img src="/press/santa/img/zh-Hant_02_workshop.webp" width="320" height="693" loading="lazy" alt="製作禮物的工坊">
+          <img src="/press/santa/img/zh-Hant_03_ranch.webp" width="320" height="693" loading="lazy" alt="馴鹿牧場">
+          <img src="/press/santa/img/zh-Hant_04_farm.webp" width="320" height="693" loading="lazy" alt="精靈與素材田">
+          <img src="/press/santa/img/zh-Hant_05_dwarf.webp" width="320" height="693" loading="lazy" alt="整備雪橇">
+          <img src="/press/santa/img/zh-Hant_06_tree.webp" width="320" height="693" loading="lazy" alt="聖誕樹">
+          <img src="/press/santa/img/zh-Hant_07_letters.webp" width="320" height="693" loading="lazy" alt="世界各地的來信">
+          <img src="/press/santa/img/zh-Hant_08_map.webp" width="320" height="693" loading="lazy" alt="世界配送地圖">
+        </div>
+        <p><a href="/press/santa/santa_press_zh-Hant.zip" download><strong>下載 8 張圖片與圖示</strong></a>（ZIP, 6 MB）</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; 2026 WELLSTERIA LLC</span>
+      <span><a href="/privacy/">プライバシーポリシー</a></span>
+    </div>
+  </footer>
+</body>
+</html>
